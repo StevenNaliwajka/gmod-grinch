@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Sync the Burrito Grinch player model to the Steam Workshop from this Linux box.
-(Copied from gmod-bmx tools/workshop_sync.py; only ITEMS differs.)
+(Adapted from gmod-bmx's tools/workshop_sync.py; this repository has one item, `grinch`.)
 
-    tools/workshop_sync.py --dry-run              pack and check all three, upload nothing
-    tools/workshop_sync.py                        sync all three (asks first)
-    tools/workshop_sync.py bmx --note "..."       just one item (bmx, map, mode)
-    tools/workshop_sync.py bmx --page-only        just the page: text, tags, icon, gallery
+    tools/workshop_sync.py --dry-run                 pack and check it, upload nothing
+    tools/workshop_sync.py                           sync it (asks first)
+    tools/workshop_sync.py grinch --note "..."       the same, with a change note
+    tools/workshop_sync.py grinch --page-only        just the page: text, tags, icon, gallery
 
 What it does, per item, the way gmpublish does and then some:
 
@@ -379,7 +379,7 @@ class Steam:
 # --------------------------------------------------------------------------
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("only", nargs="*", choices=[i["key"] for i in ITEMS] + [[]], help="bmx, map, mode (default: all)")
+    ap.add_argument("only", nargs="*", choices=[i["key"] for i in ITEMS] + [[]], help="grinch (the only item; default: all)")
     ap.add_argument("--ref", default="origin/main", help="what to publish from each repo (default origin/main)")
     ap.add_argument("--note", default="", help="the change note (default: the commit's subject)")
     ap.add_argument("--dry-run", action="store_true", help="pack and check, upload nothing")

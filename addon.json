@@ -14,7 +14,8 @@
 		"*.md",
 		".git*",
 		"*.py",
-		"*.sh"
+		"*.sh",
+		"LICENSE"
 	],
 	"description": "[h1]Have I truly become a monster?[/h1]\n\n[quote][b]The original:[/b]  [url=https://www.youtube.com/watch?v=BuKft9LpL_0&t=90s]Grinch's Ultimatum by PilotRedSun (YouTube, 1:30)[/url]\n[b]Source code:[/b]  [url=https://github.com/StevenNaliwajka/gmod-grinch]github.com/StevenNaliwajka/gmod-grinch[/url][/quote]\n\n[list]\n[*]Player model: [b]Burrito Grinch (Ultimatum)[/b]\n[*]Type [b]act dance[/b] in console\n[*]Every animation, green first-person hands, ragdoll\n[/list]\n\n[i]Santa offered you a choice. You picked the jacket.[/i]"
 }
